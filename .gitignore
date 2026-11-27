@@ -1,0 +1,14 @@
+# Test and simulation environments
+test-env/
+**/test-env/
+**/temp_*.json
+
+# Logs and local artifacts
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# OS and editor artifacts
+.vscode/
+.idea/

@@ -1,0 +1,110 @@
+[
+  {
+    "id": "Q01",
+    "task": 2,
+    "title": "Workstation Hostname",
+    "question": "What is the exact Computer Name (hostname) of your assigned workstation?",
+    "marks": 5,
+    "hintIds": ["H01-A", "H01-B"],
+    "validationType": "exact_case_insensitive"
+  },
+  {
+    "id": "Q02",
+    "task": 2,
+    "title": "Windows OS Build Number",
+    "question": "What is the Windows OS Version or Kernel Build number of this workstation?",
+    "marks": 5,
+    "hintIds": ["H02-A", "H02-B"],
+    "validationType": "regex_or_build"
+  },
+  {
+    "id": "Q03",
+    "task": 2,
+    "title": "System Architecture",
+    "question": "What is the OS Architecture of the machine (e.g., 64-bit / x64)?",
+    "marks": 5,
+    "hintIds": ["H03-A", "H03-B"],
+    "validationType": "architecture"
+  },
+  {
+    "id": "Q04",
+    "task": 4,
+    "title": "Hidden File Identification",
+    "question": "What is the name of the hidden text file located in the IT-Security department folder?",
+    "marks": 10,
+    "hintIds": ["H04-A", "H04-B"],
+    "validationType": "exact_filename"
+  },
+  {
+    "id": "Q05",
+    "task": 4,
+    "title": "Hidden Emergency Contact",
+    "question": "What is the emergency contact email address specified inside that hidden file?",
+    "marks": 10,
+    "hintIds": ["H05-A", "H05-B"],
+    "validationType": "email_normalized"
+  },
+  {
+    "id": "Q06",
+    "task": 5,
+    "title": "Synthetic Employee Usernames",
+    "question": "Name all active synthetic employee accounts created for Aegis Technologies on this workstation (provide a comma-separated list of usernames, excluding Windows built-in default accounts).",
+    "marks": 10,
+    "hintIds": ["H06-A", "H06-B"],
+    "validationType": "set_match"
+  },
+  {
+    "id": "Q07",
+    "task": 5,
+    "title": "Finance Group Member",
+    "question": "Which synthetic employee username is a designated member of the Finance-Staff local group?",
+    "marks": 10,
+    "hintIds": ["H07-A", "H07-B"],
+    "validationType": "exact_case_insensitive"
+  },
+  {
+    "id": "Q08",
+    "task": 6,
+    "title": "Aegis Background Service Name",
+    "question": "What is the Service Name of the custom Aegis background service running on this workstation?",
+    "marks": 10,
+    "hintIds": ["H08-A", "H08-B"],
+    "validationType": "exact_case_insensitive"
+  },
+  {
+    "id": "Q09",
+    "task": 6,
+    "title": "Service Startup Type",
+    "question": "What is the configured Startup Type of the Aegis telemetry service (e.g. Automatic, Manual, Disabled)?",
+    "marks": 10,
+    "hintIds": ["H09-A", "H09-B"],
+    "validationType": "exact_case_insensitive"
+  },
+  {
+    "id": "Q10",
+    "task": 7,
+    "title": "Aegis SecOps Environment Variable",
+    "question": "What is the exact value stored in the AEGIS_SECOPS_ID environment variable?",
+    "marks": 10,
+    "hintIds": ["H10-A", "H10-B"],
+    "validationType": "exact_case_insensitive"
+  },
+  {
+    "id": "Q11",
+    "task": 8,
+    "title": "Active IPv4 Network Address",
+    "question": "What is the IPv4 Address assigned to the primary active network adapter on this workstation?",
+    "marks": 5,
+    "hintIds": ["H11-A", "H11-B"],
+    "validationType": "ipv4_address"
+  },
+  {
+    "id": "Q12",
+    "task": 9,
+    "title": "Confidential Folder ACLs",
+    "question": "Which local group or security role is explicitly granted access rights on the C:\\AegisCorp\\Confidential directory?",
+    "marks": 10,
+    "hintIds": ["H12-A", "H12-B"],
+    "validationType": "exact_case_insensitive"
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "H01-A": "Use the command line utility specifically designed to return the computer's network name.",
+  "H01-B": "In Command Prompt or PowerShell, run 'hostname' or inspect the Host Name line from 'systeminfo'.",
+  
+  "H02-A": "Operating system build numbers can be discovered via graphical dialogs or system query commands.",
+  "H02-B": "Run 'winver' to see the build dialog, or run 'systeminfo | findstr /B /C:\"OS Version\"' or '(Get-ComputerInfo).OsBuildNumber' in PowerShell.",
+
+  "H03-A": "Modern enterprise Windows systems run either 32-bit (x86) or 64-bit (x64) architecture.",
+  "H03-B": "In Command Prompt, look at 'systeminfo' under 'System Type' (e.g. x64-based PC), or check '$env:PROCESSOR_ARCHITECTURE'.",
+
+  "H04-A": "Standard directory listings ignore files with the 'H' attribute. Use a flag to reveal all items.",
+  "H04-B": "Navigate to 'C:\\AegisCorp\\Departments\\IT-Security' and run 'dir /a' in CMD or 'Get-ChildItem -Force' in PowerShell.",
+
+  "H05-A": "Once you discover the hidden file, read its text content directly in your terminal.",
+  "H05-B": "Run 'type .emergency_contacts.txt' in CMD or 'Get-Content .emergency_contacts.txt' in PowerShell.",
+
+  "H06-A": "Query the local Security Accounts Manager (SAM) database to list all local accounts on the system.",
+  "H06-B": "Execute 'net user' in Command Prompt or 'Get-LocalUser' in PowerShell. Look for user accounts created for Aegis staff following standard firstinitial.lastname naming convention.",
+
+  "H07-A": "Enumerate the membership of the specific local group responsible for financial control.",
+  "H07-B": "Run 'net localgroup Finance-Staff' in CMD or 'Get-LocalGroupMember -Group Finance-Staff' in PowerShell.",
+
+  "H08-A": "Windows services have both a Display Name and a short Service Name. Look for services containing 'Aegis'.",
+  "H08-B": "In PowerShell, run 'Get-Service *Aegis*' or in CMD run 'sc query | findstr /i Aegis'. Inspect the 'Name' or 'SERVICE_NAME' field in the output.",
+
+  "H09-A": "Inspect service startup configurations using Service Control query or PowerShell service cmdlets.",
+  "H09-B": "In PowerShell, inspect '(Get-Service AegisTelemetrySvc).StartType' or in CMD run 'sc qc AegisTelemetrySvc' and check the START_TYPE field.",
+
+  "H10-A": "Custom environment variables can be listed by querying the system environment scope.",
+  "H10-B": "In CMD, run 'set AEGIS' or 'echo %AEGIS_SECOPS_ID%'. In PowerShell, run '$env:AEGIS_SECOPS_ID'.",
+
+  "H11-A": "Query your network interface configuration using standard Windows network diagnostic tools.",
+  "H11-B": "Run 'ipconfig' or 'ipconfig /all' and locate the IPv4 Address line under your active network adapter.",
+
+  "H12-A": "Analyze Discretionary Access Control Lists (DACLs) using the integrity control utility or PowerShell ACL cmdlets.",
+  "H12-B": "Run 'icacls C:\\AegisCorp\\Confidential' in CMD or '(Get-Acl C:\\AegisCorp\\Confidential).Access' in PowerShell. Check which group is listed alongside Administrators."
+}

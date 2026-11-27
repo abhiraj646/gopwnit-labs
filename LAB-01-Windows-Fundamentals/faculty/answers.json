@@ -1,0 +1,339 @@
+{
+    "groups":  {
+                   "7":  {
+                             "Q01":  "AEGIS-WS-07",
+                             "Q02":  [
+                                         "22631",
+                                         "22621",
+                                         "23H2",
+                                         "22H2",
+                                         "Windows 11 Enterprise"
+                                     ],
+                             "Q03":  [
+                                         "64-bit",
+                                         "x64",
+                                         "x86_64",
+                                         "AMD64"
+                                     ],
+                             "Q04":  ".emergency_contacts.txt",
+                             "Q05":  "secops-lead-g7@aegis.corp.internal",
+                             "Q06":  [
+                                         "j.martinez",
+                                         "s.chen",
+                                         "a.patel",
+                                         "e.vance",
+                                         "m.ross",
+                                         "c.vaughn"
+                                     ],
+                             "Q07":  "a.patel",
+                             "Q08":  "AegisTelemetrySvc",
+                             "Q09":  "Automatic",
+                             "Q10":  "SEC-2026-G7-9910",
+                             "Q11":  "10.10.7.25",
+                             "Q12":  "SecOps-Tier1",
+                             "flagToken":  "AEGIS{g7_w1nd0ws_cmd_fund4m3nt4ls_109}"
+                         },
+                   "9":  {
+                             "Q01":  "AEGIS-WS-09",
+                             "Q02":  [
+                                         "22631",
+                                         "22621",
+                                         "23H2",
+                                         "22H2",
+                                         "Windows 11 Enterprise"
+                                     ],
+                             "Q03":  [
+                                         "64-bit",
+                                         "x64",
+                                         "x86_64",
+                                         "AMD64"
+                                     ],
+                             "Q04":  ".emergency_contacts.txt",
+                             "Q05":  "secops-lead-g9@aegis.corp.internal",
+                             "Q06":  [
+                                         "j.martinez",
+                                         "s.chen",
+                                         "a.patel",
+                                         "e.vance",
+                                         "m.ross",
+                                         "c.vaughn"
+                                     ],
+                             "Q07":  "a.patel",
+                             "Q08":  "AegisTelemetrySvc",
+                             "Q09":  "Automatic",
+                             "Q10":  "SEC-2026-G9-2287",
+                             "Q11":  "10.10.9.25",
+                             "Q12":  "SecOps-Tier1",
+                             "flagToken":  "AEGIS{g9_w1nd0ws_cmd_fund4m3nt4ls_872}"
+                         },
+                   "3":  {
+                             "Q01":  "AEGIS-WS-03",
+                             "Q02":  [
+                                         "22631",
+                                         "22621",
+                                         "23H2",
+                                         "22H2",
+                                         "Windows 11 Enterprise"
+                                     ],
+                             "Q03":  [
+                                         "64-bit",
+                                         "x64",
+                                         "x86_64",
+                                         "AMD64"
+                                     ],
+                             "Q04":  ".emergency_contacts.txt",
+                             "Q05":  "secops-lead-g3@aegis.corp.internal",
+                             "Q06":  [
+                                         "j.martinez",
+                                         "s.chen",
+                                         "a.patel",
+                                         "e.vance",
+                                         "m.ross",
+                                         "c.vaughn"
+                                     ],
+                             "Q07":  "a.patel",
+                             "Q08":  "AegisTelemetrySvc",
+                             "Q09":  "Automatic",
+                             "Q10":  "SEC-2026-G3-7734",
+                             "Q11":  "10.10.3.25",
+                             "Q12":  "SecOps-Tier1",
+                             "flagToken":  "AEGIS{g3_w1nd0ws_cmd_fund4m3nt4ls_345}"
+                         },
+                   "5":  {
+                             "Q01":  "AEGIS-WS-05",
+                             "Q02":  [
+                                         "22631",
+                                         "22621",
+                                         "23H2",
+                                         "22H2",
+                                         "Windows 11 Enterprise"
+                                     ],
+                             "Q03":  [
+                                         "64-bit",
+                                         "x64",
+                                         "x86_64",
+                                         "AMD64"
+                                     ],
+                             "Q04":  ".emergency_contacts.txt",
+                             "Q05":  "secops-lead-g5@aegis.corp.internal",
+                             "Q06":  [
+                                         "j.martinez",
+                                         "s.chen",
+                                         "a.patel",
+                                         "e.vance",
+                                         "m.ross",
+                                         "c.vaughn"
+                                     ],
+                             "Q07":  "a.patel",
+                             "Q08":  "AegisTelemetrySvc",
+                             "Q09":  "Automatic",
+                             "Q10":  "SEC-2026-G5-5567",
+                             "Q11":  "10.10.5.25",
+                             "Q12":  "SecOps-Tier1",
+                             "flagToken":  "AEGIS{g5_w1nd0ws_cmd_fund4m3nt4ls_678}"
+                         },
+                   "2":  {
+                             "Q01":  "AEGIS-WS-02",
+                             "Q02":  [
+                                         "22631",
+                                         "22621",
+                                         "23H2",
+                                         "22H2",
+                                         "Windows 11 Enterprise"
+                                     ],
+                             "Q03":  [
+                                         "64-bit",
+                                         "x64",
+                                         "x86_64",
+                                         "AMD64"
+                                     ],
+                             "Q04":  ".emergency_contacts.txt",
+                             "Q05":  "secops-lead-g2@aegis.corp.internal",
+                             "Q06":  [
+                                         "j.martinez",
+                                         "s.chen",
+                                         "a.patel",
+                                         "e.vance",
+                                         "m.ross",
+                                         "c.vaughn"
+                                     ],
+                             "Q07":  "a.patel",
+                             "Q08":  "AegisTelemetrySvc",
+                             "Q09":  "Automatic",
+                             "Q10":  "SEC-2026-G2-4421",
+                             "Q11":  "10.10.2.25",
+                             "Q12":  "SecOps-Tier1",
+                             "flagToken":  "AEGIS{g2_w1nd0ws_cmd_fund4m3nt4ls_412}"
+                         },
+                   "1":  {
+                             "Q06":  [
+                                         "j.martinez",
+                                         "s.chen",
+                                         "a.patel",
+                                         "e.vance",
+                                         "m.ross",
+                                         "c.vaughn"
+                                     ],
+                             "Q01":  "AEGIS-WS-01",
+                             "Q11":  "172.28.192.1",
+                             "Q05":  "s.chen@aegis.corp.inter",
+                             "Q09":  "Automatic",
+                             "Q12":  "SecOps-Tier1",
+                             "Q08":  "AegisTelemetrySvc",
+                             "Q10":  "SEC-2026-G1-8812",
+                             "flagToken":  "AEGIS{g1_w1nd0ws_cmd_fund4m3nt4ls_981}",
+                             "Q04":  ".emergency_contacts.txt",
+                             "Q03":  [
+                                         "64-bit",
+                                         "64-bit",
+                                         "x64",
+                                         "x86_64",
+                                         "AMD64"
+                                     ],
+                             "Q07":  "a.patel",
+                             "Q02":  [
+                                         "26300",
+                                         "22631",
+                                         "22621",
+                                         "23H2",
+                                         "22H2",
+                                         "Windows 11"
+                                     ]
+                         },
+                   "4":  {
+                             "Q01":  "AEGIS-WS-04",
+                             "Q02":  [
+                                         "22631",
+                                         "22621",
+                                         "23H2",
+                                         "22H2",
+                                         "Windows 11 Enterprise"
+                                     ],
+                             "Q03":  [
+                                         "64-bit",
+                                         "x64",
+                                         "x86_64",
+                                         "AMD64"
+                                     ],
+                             "Q04":  ".emergency_contacts.txt",
+                             "Q05":  "secops-lead-g4@aegis.corp.internal",
+                             "Q06":  [
+                                         "j.martinez",
+                                         "s.chen",
+                                         "a.patel",
+                                         "e.vance",
+                                         "m.ross",
+                                         "c.vaughn"
+                                     ],
+                             "Q07":  "a.patel",
+                             "Q08":  "AegisTelemetrySvc",
+                             "Q09":  "Automatic",
+                             "Q10":  "SEC-2026-G4-1198",
+                             "Q11":  "10.10.4.25",
+                             "Q12":  "SecOps-Tier1",
+                             "flagToken":  "AEGIS{g4_w1nd0ws_cmd_fund4m3nt4ls_992}"
+                         },
+                   "6":  {
+                             "Q01":  "AEGIS-WS-06",
+                             "Q02":  [
+                                         "22631",
+                                         "22621",
+                                         "23H2",
+                                         "22H2",
+                                         "Windows 11 Enterprise"
+                                     ],
+                             "Q03":  [
+                                         "64-bit",
+                                         "x64",
+                                         "x86_64",
+                                         "AMD64"
+                                     ],
+                             "Q04":  ".emergency_contacts.txt",
+                             "Q05":  "secops-lead-g6@aegis.corp.internal",
+                             "Q06":  [
+                                         "j.martinez",
+                                         "s.chen",
+                                         "a.patel",
+                                         "e.vance",
+                                         "m.ross",
+                                         "c.vaughn"
+                                     ],
+                             "Q07":  "a.patel",
+                             "Q08":  "AegisTelemetrySvc",
+                             "Q09":  "Automatic",
+                             "Q10":  "SEC-2026-G6-3342",
+                             "Q11":  "10.10.6.25",
+                             "Q12":  "SecOps-Tier1",
+                             "flagToken":  "AEGIS{g6_w1nd0ws_cmd_fund4m3nt4ls_234}"
+                         },
+                   "10":  {
+                              "Q01":  "AEGIS-WS-10",
+                              "Q02":  [
+                                          "22631",
+                                          "22621",
+                                          "23H2",
+                                          "22H2",
+                                          "Windows 11 Enterprise"
+                                      ],
+                              "Q03":  [
+                                          "64-bit",
+                                          "x64",
+                                          "x86_64",
+                                          "AMD64"
+                                      ],
+                              "Q04":  ".emergency_contacts.txt",
+                              "Q05":  "secops-lead-g10@aegis.corp.internal",
+                              "Q06":  [
+                                          "j.martinez",
+                                          "s.chen",
+                                          "a.patel",
+                                          "e.vance",
+                                          "m.ross",
+                                          "c.vaughn"
+                                      ],
+                              "Q07":  "a.patel",
+                              "Q08":  "AegisTelemetrySvc",
+                              "Q09":  "Automatic",
+                              "Q10":  "SEC-2026-G10-7751",
+                              "Q11":  "10.10.10.25",
+                              "Q12":  "SecOps-Tier1",
+                              "flagToken":  "AEGIS{g10_w1nd0ws_cmd_fund4m3nt4ls_517}"
+                          },
+                   "8":  {
+                             "Q01":  "AEGIS-WS-08",
+                             "Q02":  [
+                                         "22631",
+                                         "22621",
+                                         "23H2",
+                                         "22H2",
+                                         "Windows 11 Enterprise"
+                                     ],
+                             "Q03":  [
+                                         "64-bit",
+                                         "x64",
+                                         "x86_64",
+                                         "AMD64"
+                                     ],
+                             "Q04":  ".emergency_contacts.txt",
+                             "Q05":  "secops-lead-g8@aegis.corp.internal",
+                             "Q06":  [
+                                         "j.martinez",
+                                         "s.chen",
+                                         "a.patel",
+                                         "e.vance",
+                                         "m.ross",
+                                         "c.vaughn"
+                                     ],
+                             "Q07":  "a.patel",
+                             "Q08":  "AegisTelemetrySvc",
+                             "Q09":  "Automatic",
+                             "Q10":  "SEC-2026-G8-6623",
+                             "Q11":  "10.10.8.25",
+                             "Q12":  "SecOps-Tier1",
+                             "flagToken":  "AEGIS{g8_w1nd0ws_cmd_fund4m3nt4ls_236}"
+                         }
+               },
+    "labId":  "LAB-01",
+    "version":  "1.0.0",
+    "lastUpdated":  "2026-11-27T19:40:43"
+}

@@ -1,0 +1,17 @@
+AEGIS TECHNOLOGIES INC. — SECURITY OPERATIONS CENTER
+INCIDENT INTAKE & WORKSTATION BASELINE FORM
+Form ID: SOC-FRM-2026-01
+Classification: Aegis Internal
+
+Analyst Name: _______________________
+Date / Time: ________________________
+Workstation Hostname: _______________
+OS Edition / Kernel Build: __________
+Primary IPv4 Address: _______________
+Active Department: __________________
+
+DISCOVERED SENSITIVE ARTIFACTS:
+1. Hidden Files: ____________________
+2. Background Services: _____________
+3. Discovered Accounts: _____________
+4. Verification Flag: _______________

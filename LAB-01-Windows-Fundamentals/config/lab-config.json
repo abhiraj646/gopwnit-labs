@@ -1,0 +1,167 @@
+{
+  "lab": {
+    "id": "LAB-01",
+    "name": "Windows Fundamentals and Command Line",
+    "difficulty": "Beginner",
+    "durationMinutes": 120,
+    "targetOS": "Windows 11",
+    "organization": "Aegis Technologies",
+    "scenarioRole": "Junior Cybersecurity Analyst (SOC Tier 1)",
+    "scenarioUser": "j.martinez",
+    "totalMarks": 100,
+    "passMark": 70,
+    "defaultLabRoot": "C:\\AegisCorp",
+    "testLabRoot": ".\\test-env\\AegisCorp"
+  },
+  "environment": {
+    "organizationDomain": "aegis.corp.internal",
+    "workstationHostnamePrefix": "AEGIS-WS-",
+    "defaultEnvironmentVariables": {
+      "AEGIS_ENVIRONMENT": "Production",
+      "AEGIS_SECOPS_ID": "SEC-2026-9941",
+      "AEGIS_POLICY_SERVER": "policy.aegis.corp.internal",
+      "AEGIS_LOG_LEVEL": "INFO"
+    },
+    "departments": [
+      {
+        "name": "IT-Security",
+        "folder": "Departments\\IT-Security",
+        "group": "SecOps-Tier1",
+        "description": "Security Operations Center, Threat Intelligence, and Incident Response"
+      },
+      {
+        "name": "Finance",
+        "folder": "Departments\\Finance",
+        "group": "Finance-Staff",
+        "description": "Financial planning, accounting, and payroll"
+      },
+      {
+        "name": "Human-Resources",
+        "folder": "Departments\\Human-Resources",
+        "group": "HR-Personnel",
+        "description": "Employee onboarding, benefits, and workplace relations"
+      },
+      {
+        "name": "Engineering",
+        "folder": "Departments\\Engineering",
+        "group": "Dev-Engineers",
+        "description": "Software architecture, defense tooling development, and infrastructure"
+      }
+    ],
+    "syntheticAccounts": [
+      { "username": "j.martinez", "fullName": "Javier Martinez", "title": "Junior Security Analyst", "group": "SecOps-Tier1", "isTargetUser": true },
+      { "username": "s.chen", "fullName": "Sarah Chen", "title": "Senior Systems Administrator", "group": "IT-Admins", "isAdmin": true },
+      { "username": "a.patel", "fullName": "Ananya Patel", "title": "Lead Financial Controller", "group": "Finance-Staff" },
+      { "username": "e.vance", "fullName": "Eli Vance", "title": "HR Director", "group": "HR-Personnel" },
+      { "username": "m.ross", "fullName": "Marcus Ross", "title": "Principal Software Engineer", "group": "Dev-Engineers" },
+      { "username": "c.vaughn", "fullName": "Claire Vaughn", "title": "Chief Information Security Officer", "group": "SecOps-Tier1", "isAdmin": true }
+    ],
+    "localGroups": [
+      { "name": "SecOps-Tier1", "description": "Tier 1 Security Operations Analysts" },
+      { "name": "IT-Admins", "description": "Enterprise IT Systems Administration" },
+      { "name": "Finance-Staff", "description": "Authorized Financial Controllers" },
+      { "name": "HR-Personnel", "description": "Human Resources Representatives" },
+      { "name": "Dev-Engineers", "description": "Software Engineering Team" }
+    ],
+    "service": {
+      "name": "AegisTelemetrySvc",
+      "displayName": "Aegis Endpoint Telemetry Service",
+      "description": "Monitors internal process activity and reports endpoint security metrics to Aegis SIEM.",
+      "executable": "AegisTelemetry.exe",
+      "startupType": "Automatic",
+      "status": "Running"
+    }
+  },
+  "groups": [
+    {
+      "groupId": 1,
+      "workstation": "AEGIS-WS-01",
+      "secopsId": "SEC-2026-G1-8812",
+      "flagToken": "AEGIS{g1_w1nd0ws_cmd_fund4m3nt4ls_981}",
+      "emergencyContact": "secops-lead-g1@aegis.corp.internal (Ext: 4401)",
+      "subnet": "10.10.1.0/24",
+      "assignedIP": "10.10.1.25"
+    },
+    {
+      "groupId": 2,
+      "workstation": "AEGIS-WS-02",
+      "secopsId": "SEC-2026-G2-4421",
+      "flagToken": "AEGIS{g2_w1nd0ws_cmd_fund4m3nt4ls_412}",
+      "emergencyContact": "secops-lead-g2@aegis.corp.internal (Ext: 4402)",
+      "subnet": "10.10.2.0/24",
+      "assignedIP": "10.10.2.25"
+    },
+    {
+      "groupId": 3,
+      "workstation": "AEGIS-WS-03",
+      "secopsId": "SEC-2026-G3-7734",
+      "flagToken": "AEGIS{g3_w1nd0ws_cmd_fund4m3nt4ls_345}",
+      "emergencyContact": "secops-lead-g3@aegis.corp.internal (Ext: 4403)",
+      "subnet": "10.10.3.0/24",
+      "assignedIP": "10.10.3.25"
+    },
+    {
+      "groupId": 4,
+      "workstation": "AEGIS-WS-04",
+      "secopsId": "SEC-2026-G4-1198",
+      "flagToken": "AEGIS{g4_w1nd0ws_cmd_fund4m3nt4ls_992}",
+      "emergencyContact": "secops-lead-g4@aegis.corp.internal (Ext: 4404)",
+      "subnet": "10.10.4.0/24",
+      "assignedIP": "10.10.4.25"
+    },
+    {
+      "groupId": 5,
+      "workstation": "AEGIS-WS-05",
+      "secopsId": "SEC-2026-G5-5567",
+      "flagToken": "AEGIS{g5_w1nd0ws_cmd_fund4m3nt4ls_678}",
+      "emergencyContact": "secops-lead-g5@aegis.corp.internal (Ext: 4405)",
+      "subnet": "10.10.5.0/24",
+      "assignedIP": "10.10.5.25"
+    },
+    {
+      "groupId": 6,
+      "workstation": "AEGIS-WS-06",
+      "secopsId": "SEC-2026-G6-3342",
+      "flagToken": "AEGIS{g6_w1nd0ws_cmd_fund4m3nt4ls_234}",
+      "emergencyContact": "secops-lead-g6@aegis.corp.internal (Ext: 4406)",
+      "subnet": "10.10.6.0/24",
+      "assignedIP": "10.10.6.25"
+    },
+    {
+      "groupId": 7,
+      "workstation": "AEGIS-WS-07",
+      "secopsId": "SEC-2026-G7-9910",
+      "flagToken": "AEGIS{g7_w1nd0ws_cmd_fund4m3nt4ls_109}",
+      "emergencyContact": "secops-lead-g7@aegis.corp.internal (Ext: 4407)",
+      "subnet": "10.10.7.0/24",
+      "assignedIP": "10.10.7.25"
+    },
+    {
+      "groupId": 8,
+      "workstation": "AEGIS-WS-08",
+      "secopsId": "SEC-2026-G8-6623",
+      "flagToken": "AEGIS{g8_w1nd0ws_cmd_fund4m3nt4ls_236}",
+      "emergencyContact": "secops-lead-g8@aegis.corp.internal (Ext: 4408)",
+      "subnet": "10.10.8.0/24",
+      "assignedIP": "10.10.8.25"
+    },
+    {
+      "groupId": 9,
+      "workstation": "AEGIS-WS-09",
+      "secopsId": "SEC-2026-G9-2287",
+      "flagToken": "AEGIS{g9_w1nd0ws_cmd_fund4m3nt4ls_872}",
+      "emergencyContact": "secops-lead-g9@aegis.corp.internal (Ext: 4409)",
+      "subnet": "10.10.9.0/24",
+      "assignedIP": "10.10.9.25"
+    },
+    {
+      "groupId": 10,
+      "workstation": "AEGIS-WS-10",
+      "secopsId": "SEC-2026-G10-7751",
+      "flagToken": "AEGIS{g10_w1nd0ws_cmd_fund4m3nt4ls_517}",
+      "emergencyContact": "secops-lead-g10@aegis.corp.internal (Ext: 4410)",
+      "subnet": "10.10.10.0/24",
+      "assignedIP": "10.10.10.25"
+    }
+  ]
+}
