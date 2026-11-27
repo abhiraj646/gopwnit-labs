@@ -1,4 +1,4 @@
-<#
+﻿<#
 .SYNOPSIS
     Automated validator and grading script for LAB-01: Windows Fundamentals and Command Line.
 .DESCRIPTION
@@ -151,7 +151,12 @@ foreach ($q in $questions) {
             }
             "set_match" {
                 # Q06: User accounts
-                $studentAccounts = if ($studentVal -is [System.Array]) { $studentVal } else { ($studentVal -split "[,;\s]+") | Where-Object { $_ -ne "" } }
+                $studentAccounts = @()
+                if ($studentVal -is [System.Array]) {
+                    $studentAccounts = $studentVal
+                } else {
+                    $studentAccounts = ([string]$studentVal -split '[,;\s]+') | Where-Object { -not [string]::IsNullOrWhiteSpace($_) }
+                }
                 $normStudentSet = [System.Collections.Generic.HashSet[string]]::new([System.StringComparer]::InvariantCultureIgnoreCase)
                 foreach ($acc in $studentAccounts) { $normStudentSet.Add((Normalize-String $acc)) | Out-Null }
                 
@@ -168,13 +173,13 @@ foreach ($q in $questions) {
                     $feedback = "Correct (All 6 synthetic accounts matched)"
                 } elseif ($matchCount -ge 4) {
                     $earned = 7
-                    $feedback = "Partial Credit ($matchCount/6 accounts matched)"
+                    $feedback = "Partial Credit ($($matchCount)/6 accounts matched)"
                 } elseif ($matchCount -ge 2) {
                     $earned = 4
-                    $feedback = "Partial Credit ($matchCount/6 accounts matched)"
+                    $feedback = "Partial Credit ($($matchCount)/6 accounts matched)"
                 } else {
                     $earned = 0
-                    $feedback = "Incorrect ($matchCount/6 accounts matched)"
+                    $feedback = "Incorrect ($($matchCount)/6 accounts matched)"
                 }
             }
             "ipv4_address" {
